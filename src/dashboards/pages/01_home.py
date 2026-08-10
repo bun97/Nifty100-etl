@@ -27,7 +27,7 @@ latest = load_db(
 )
 
 col1, col2, col3 = st.columns(3)
-col1.metric("Avg ROE", f"{latest['return_on_equity_pct'].mean():.1f}%")
+col1.metric("Median ROE", f"{latest['return_on_equity_pct'].median():.1f}%")
 col2.metric("Avg D/E", f"{latest['debt_to_equity'].mean():.2f}")
 col3.metric("Avg NPM", f"{latest['net_profit_margin_pct'].mean():.1f}%")
 
