@@ -1,0 +1,390 @@
+company_id,type,rule_triggered,text
+ABB,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+ABB,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+ABB,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+ADANIENSOL,pro,free_cash_flow rule,Generates positive free cash flow
+ADANIENSOL,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+ADANIENSOL,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+ADANIENT,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+ADANIGREEN,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+ADANIGREEN,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+ADANIGREEN,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+ADANIPORTS,pro,free_cash_flow rule,Generates positive free cash flow
+ADANIPORTS,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+ADANIPORTS,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+ADANIPOWER,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+ADANIPOWER,pro,free_cash_flow rule,Generates positive free cash flow
+ADANIPOWER,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+AMBUJACEM,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+AMBUJACEM,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+AMBUJACEM,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+APOLLOHOSP,pro,free_cash_flow rule,Generates positive free cash flow
+APOLLOHOSP,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+APOLLOHOSP,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+ASIANPAINT,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+ASIANPAINT,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+ASIANPAINT,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+ATGL,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+ATGL,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+ATGL,pro,return_on_equity_pct rule,Above-average Return on Equity (>15%)
+AXISBANK,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+AXISBANK,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+AXISBANK,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+BAJAJ-AUTO,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+BAJAJ-AUTO,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+BAJAJ-AUTO,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+BAJAJFINSV,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+BAJAJFINSV,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+BAJAJFINSV,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+BAJAJHLDNG,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+BAJAJHLDNG,pro,free_cash_flow rule,Generates positive free cash flow
+BAJAJHLDNG,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+BAJFINANCE,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+BAJFINANCE,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+BAJFINANCE,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+BANKBARODA,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+BANKBARODA,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+BANKBARODA,pro,return_on_equity_pct rule,Above-average Return on Equity (>15%)
+BEL,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+BEL,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+BEL,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+BHARTIARTL,pro,free_cash_flow rule,Generates positive free cash flow
+BHARTIARTL,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+BHARTIARTL,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+BOSCHLTD,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+BOSCHLTD,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+BOSCHLTD,pro,free_cash_flow rule,Generates positive free cash flow
+BPCL,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+BPCL,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+BPCL,pro,free_cash_flow rule,Generates positive free cash flow
+BRITANNIA,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+BRITANNIA,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+BRITANNIA,pro,free_cash_flow rule,Generates positive free cash flow
+CANBK,pro,free_cash_flow rule,Generates positive free cash flow
+CANBK,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+CANBK,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+CHOLAFIN,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+CHOLAFIN,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+CHOLAFIN,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+CIPLA,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+CIPLA,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+CIPLA,pro,free_cash_flow rule,Generates positive free cash flow
+COALINDIA,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+COALINDIA,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+COALINDIA,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+DABUR,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+DABUR,pro,free_cash_flow rule,Generates positive free cash flow
+DABUR,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+DIVISLAB,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+DIVISLAB,pro,free_cash_flow rule,Generates positive free cash flow
+DIVISLAB,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+DLF,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+DLF,pro,free_cash_flow rule,Generates positive free cash flow
+DLF,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+DMART,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+DMART,pro,free_cash_flow rule,Generates positive free cash flow
+DMART,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+DRREDDY,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+DRREDDY,pro,free_cash_flow rule,Generates positive free cash flow
+DRREDDY,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+EICHERMOT,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+EICHERMOT,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+EICHERMOT,pro,free_cash_flow rule,Generates positive free cash flow
+GAIL,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+GAIL,pro,free_cash_flow rule,Generates positive free cash flow
+GAIL,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+GODREJCP,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+HAL,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+HAL,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+HAL,pro,free_cash_flow rule,Generates positive free cash flow
+HAVELLS,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+HAVELLS,pro,free_cash_flow rule,Generates positive free cash flow
+HAVELLS,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+HCLTECH,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+HCLTECH,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+HCLTECH,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+HDFCBANK,pro,free_cash_flow rule,Generates positive free cash flow
+HDFCBANK,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+HDFCBANK,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+HDFCLIFE,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+HDFCLIFE,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+HDFCLIFE,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+HEROMOTOCO,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+HEROMOTOCO,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+HEROMOTOCO,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+HINDALCO,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+HINDALCO,pro,free_cash_flow rule,Generates positive free cash flow
+HINDALCO,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+HINDUNILVR,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+HINDUNILVR,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+HINDUNILVR,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+ICICIBANK,pro,free_cash_flow rule,Generates positive free cash flow
+ICICIBANK,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+ICICIBANK,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+ICICIGI,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+ICICIGI,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+ICICIGI,pro,free_cash_flow rule,Generates positive free cash flow
+ICICIPRULI,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+ICICIPRULI,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+ICICIPRULI,pro,free_cash_flow rule,Generates positive free cash flow
+INDIGO,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+INDIGO,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+INDIGO,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+INDUSINDBK,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+INDUSINDBK,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+INFY,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+INFY,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+INFY,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+IOC,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+IOC,pro,free_cash_flow rule,Generates positive free cash flow
+IOC,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+IRCTC,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+IRCTC,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+IRCTC,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+IRFC,pro,free_cash_flow rule,Generates positive free cash flow
+IRFC,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+IRFC,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+ITC,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+ITC,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+ITC,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+JINDALSTEL,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+JINDALSTEL,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+JINDALSTEL,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+JIOFIN,pro,debt_to_equity rule,Debt-free balance sheet
+JIOFIN,pro,free_cash_flow rule,Generates positive free cash flow
+JIOFIN,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+JSWENERGY,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+JSWENERGY,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+JSWENERGY,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+JSWSTEEL,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+KOTAKBANK,pro,free_cash_flow rule,Generates positive free cash flow
+KOTAKBANK,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+KOTAKBANK,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+LICI,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+LICI,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+LICI,pro,debt_to_equity rule,Debt-free balance sheet
+LODHA,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+LODHA,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+LODHA,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+LT,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+LT,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+LT,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+LTIM,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+LTIM,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+LTIM,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+M&M,pro,return_on_equity_pct rule,Above-average Return on Equity (>15%)
+MARUTI,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+MARUTI,pro,free_cash_flow rule,Generates positive free cash flow
+MARUTI,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+MOTHERSON,pro,free_cash_flow rule,Generates positive free cash flow
+MOTHERSON,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+MOTHERSON,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+NAUKRI,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+NAUKRI,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+NAUKRI,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+NESTLEIND,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+NESTLEIND,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+NESTLEIND,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+NHPC,pro,free_cash_flow rule,Generates positive free cash flow
+NHPC,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+NHPC,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+NTPC,pro,free_cash_flow rule,Generates positive free cash flow
+NTPC,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+NTPC,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+ONGC,pro,free_cash_flow rule,Generates positive free cash flow
+ONGC,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+ONGC,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+PFC,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+PFC,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+PFC,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+PIDILITIND,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+PIDILITIND,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+PIDILITIND,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+PNB,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+PNB,pro,asset_turnover rule,Efficient asset utilisation (asset turnover >1.5x)
+PNB,pro,return_on_equity_pct rule,Above-average Return on Equity (>15%)
+POWERGRID,pro,free_cash_flow rule,Generates positive free cash flow
+POWERGRID,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+POWERGRID,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+RECLTD,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+RECLTD,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+RECLTD,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+RELIANCE,pro,free_cash_flow rule,Generates positive free cash flow
+RELIANCE,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+RELIANCE,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+SBILIFE,pro,debt_to_equity rule,Debt-free balance sheet
+SBILIFE,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+SBILIFE,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+SBIN,pro,free_cash_flow rule,Generates positive free cash flow
+SHREECEM,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+SHREECEM,pro,free_cash_flow rule,Generates positive free cash flow
+SHREECEM,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+SHRIRAMFIN,pro,net_profit_margin_pct rule,High net profit margin (>20%)
+SHRIRAMFIN,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+SHRIRAMFIN,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+SIEMENS,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+SIEMENS,pro,free_cash_flow rule,Generates positive free cash flow
+SIEMENS,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+SUNPHARMA,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+SUNPHARMA,pro,free_cash_flow rule,Generates positive free cash flow
+SUNPHARMA,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+TATACONSUM,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+TATACONSUM,pro,free_cash_flow rule,Generates positive free cash flow
+TATACONSUM,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+TATAMOTORS,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+TATAMOTORS,pro,free_cash_flow rule,Generates positive free cash flow
+TATAMOTORS,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+TATAPOWER,pro,free_cash_flow rule,Generates positive free cash flow
+TATAPOWER,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+TATASTEEL,pro,free_cash_flow rule,Generates positive free cash flow
+TCS,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+TCS,pro,return_on_capital_pct rule,Excellent Return on Capital Employed (>25%)
+TCS,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+TECHM,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+TECHM,pro,free_cash_flow rule,Generates positive free cash flow
+TECHM,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+TITAN,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+TITAN,pro,free_cash_flow rule,Generates positive free cash flow
+TITAN,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+TORNTPHARM,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+TORNTPHARM,pro,free_cash_flow rule,Generates positive free cash flow
+TORNTPHARM,pro,operating_profit_margin_pct rule,"Strong operating margin (>25%), efficient core operations"
+TRENT,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+TRENT,pro,free_cash_flow rule,Generates positive free cash flow
+TRENT,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+TVSMOTOR,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
+TVSMOTOR,pro,return_on_equity_pct rule,Above-average Return on Equity (>15%)
+ULTRACEMCO,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
+ULTRACEMCO,pro,free_cash_flow rule,Generates positive free cash flow
+ULTRACEMCO,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
+UNIONBANK,pro,free_cash_flow rule,Generates positive free cash flow
+UNIONBANK,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+UNIONBANK,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
+UNITDSPR,pro,free_cash_flow rule,Generates positive free cash flow
+VBL,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+VEDL,pro,free_cash_flow rule,Generates positive free cash flow
+VEDL,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+WIPRO,pro,free_cash_flow rule,Generates positive free cash flow
+WIPRO,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+ZOMATO,pro,free_cash_flow rule,Generates positive free cash flow
+ZOMATO,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
+ZYDUSLIFE,pro,free_cash_flow rule,Generates positive free cash flow
+ADANIENSOL,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+ADANIENSOL,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+ADANIENT,con,free_cash_flow rule,Negative free cash flow - burning cash
+ADANIENT,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth monitoring"
+ADANIGREEN,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+ADANIGREEN,con,free_cash_flow rule,Negative free cash flow - burning cash
+ADANIGREEN,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+ADANIPORTS,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+AMBUJACEM,con,free_cash_flow rule,Negative free cash flow - burning cash
+AXISBANK,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+AXISBANK,con,free_cash_flow rule,Negative free cash flow - burning cash
+AXISBANK,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+BAJAJFINSV,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+BAJAJFINSV,con,free_cash_flow rule,Negative free cash flow - burning cash
+BAJAJFINSV,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+BAJAJHLDNG,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+BAJAJHLDNG,con,return_on_capital_pct rule,Low Return on Capital Employed (<5%)
+BAJAJHLDNG,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+BAJFINANCE,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+BAJFINANCE,con,free_cash_flow rule,Negative free cash flow - burning cash
+BAJFINANCE,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+BANKBARODA,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+BANKBARODA,con,free_cash_flow rule,Negative free cash flow - burning cash
+BANKBARODA,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+BEL,con,free_cash_flow rule,Negative free cash flow - burning cash
+BHARTIARTL,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+BHEL,con,free_cash_flow rule,Negative free cash flow - burning cash
+BHEL,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+BHEL,con,return_on_capital_pct rule,Low Return on Capital Employed (<5%)
+CANBK,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+CANBK,con,return_on_capital_pct rule,Low Return on Capital Employed (<5%)
+CANBK,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+CHOLAFIN,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+CHOLAFIN,con,free_cash_flow rule,Negative free cash flow - burning cash
+CHOLAFIN,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+COALINDIA,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+DLF,con,return_on_capital_pct rule,Low Return on Capital Employed (<5%)
+DLF,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+DLF,con,return_on_equity_pct rule,Below-average Return on Equity (<8%)
+GODREJCP,con,return_on_equity_pct rule,Negative Return on Equity - shareholders currently losing value
+GODREJCP,con,free_cash_flow rule,Negative free cash flow - burning cash
+GODREJCP,con,net_profit_margin_pct rule,Currently loss-making at the net level
+GRASIM,con,free_cash_flow rule,Negative free cash flow - burning cash
+GRASIM,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+GRASIM,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth monitoring"
+HDFCBANK,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+HDFCBANK,con,interest_coverage rule,"Weak interest coverage (<1.5x), limited buffer to service debt"
+HDFCBANK,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+HDFCLIFE,con,free_cash_flow rule,Negative free cash flow - burning cash
+HDFCLIFE,con,net_profit_margin_pct rule,"Thin net profit margins (<3%), limited pricing power"
+ICICIBANK,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+ICICIBANK,con,interest_coverage rule,"Weak interest coverage (<1.5x), limited buffer to service debt"
+ICICIBANK,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+ICICIPRULI,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+ICICIPRULI,con,net_profit_margin_pct rule,"Thin net profit margins (<3%), limited pricing power"
+ICICIPRULI,con,return_on_equity_pct rule,Below-average Return on Equity (<8%)
+INDUSINDBK,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+INDUSINDBK,con,free_cash_flow rule,Negative free cash flow - burning cash
+INDUSINDBK,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+IRFC,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+IRFC,con,interest_coverage rule,"Weak interest coverage (<1.5x), limited buffer to service debt"
+IRFC,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+JINDALSTEL,con,free_cash_flow rule,Negative free cash flow - burning cash
+JIOFIN,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+JIOFIN,con,return_on_capital_pct rule,Low Return on Capital Employed (<5%)
+JIOFIN,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+JSWENERGY,con,free_cash_flow rule,Negative free cash flow - burning cash
+JSWENERGY,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+JSWENERGY,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth monitoring"
+JSWSTEEL,con,free_cash_flow rule,Negative free cash flow - burning cash
+JSWSTEEL,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth monitoring"
+KOTAKBANK,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+KOTAKBANK,con,interest_coverage rule,"Weak interest coverage (<1.5x), limited buffer to service debt"
+KOTAKBANK,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+LICI,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+LICI,con,operating_profit_margin_pct rule,"Low operating margin (<5%), thin operational buffer"
+LODHA,con,free_cash_flow rule,Negative free cash flow - burning cash
+LODHA,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+M&M,con,free_cash_flow rule,Negative free cash flow - burning cash
+M&M,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+M&M,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth monitoring"
+NAUKRI,con,free_cash_flow rule,Negative free cash flow - burning cash
+NAUKRI,con,return_on_capital_pct rule,Low Return on Capital Employed (<5%)
+NAUKRI,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+NHPC,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+NTPC,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth monitoring"
+PFC,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+PFC,con,free_cash_flow rule,Negative free cash flow - burning cash
+PFC,con,interest_coverage rule,"Weak interest coverage (<1.5x), limited buffer to service debt"
+PNB,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+PNB,con,free_cash_flow rule,Negative free cash flow - burning cash
+PNB,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+POWERGRID,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
+POWERGRID,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth monitoring"
+RECLTD,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+RECLTD,con,free_cash_flow rule,Negative free cash flow - burning cash
+RECLTD,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+SBILIFE,con,free_cash_flow rule,Negative free cash flow - burning cash
+SBILIFE,con,return_on_capital_pct rule,Low Return on Capital Employed (<5%)
+SBILIFE,con,net_profit_margin_pct rule,"Thin net profit margins (<3%), limited pricing power"
+SBIN,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+SHRIRAMFIN,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+SHRIRAMFIN,con,free_cash_flow rule,Negative free cash flow - burning cash
+SHRIRAMFIN,con,interest_coverage rule,"Weak interest coverage (<1.5x), limited buffer to service debt"
+TATACONSUM,con,return_on_equity_pct rule,Below-average Return on Equity (<8%)
+TATAMOTORS,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth monitoring"
+TATAPOWER,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth monitoring"
+TATASTEEL,con,return_on_equity_pct rule,Negative Return on Equity - shareholders currently losing value
+TATASTEEL,con,net_profit_margin_pct rule,Currently loss-making at the net level
+TATASTEEL,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+TITAN,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+TITAN,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth monitoring"
+TVSMOTOR,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+TVSMOTOR,con,free_cash_flow rule,Negative free cash flow - burning cash
+TVSMOTOR,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
+UNIONBANK,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
+UNIONBANK,con,interest_coverage rule,"Weak interest coverage (<1.5x), limited buffer to service debt"
+UNIONBANK,con,return_on_capital_pct rule,Low Return on Capital Employed (<5%)
+VBL,con,free_cash_flow rule,Negative free cash flow - burning cash
