@@ -1,0 +1,94 @@
+company_id,cluster_id,cluster_name,distance_from_centroid
+ABB,4,High-Quality Growth,0.966
+ADANIENSOL,0,Balanced Performer,0.971
+ADANIENT,0,Balanced Performer,0.505
+ADANIGREEN,2,Leveraged,0.873
+ADANIPORTS,1,Balanced Performer,0.447
+ADANIPOWER,1,Balanced Performer,1.966
+AMBUJACEM,0,Balanced Performer,0.87
+APOLLOHOSP,0,Balanced Performer,0.856
+ASIANPAINT,4,High-Quality Growth,0.456
+ATGL,4,High-Quality Growth,0.84
+AXISBANK,2,Leveraged,0.656
+BAJAJ-AUTO,4,High-Quality Growth,0.495
+BAJAJFINSV,2,Leveraged,1.225
+BAJAJHLDNG,1,Balanced Performer,0.973
+BAJFINANCE,2,Leveraged,1.239
+BANKBARODA,2,Leveraged,0.891
+BEL,3,Balanced Performer,0.863
+BHARTIARTL,0,Balanced Performer,0.82
+BHEL,0,Balanced Performer,0.791
+BOSCHLTD,4,High-Quality Growth,0.445
+BPCL,3,Balanced Performer,1.775
+BRITANNIA,3,Balanced Performer,0.57
+CANBK,2,Leveraged,1.04
+CHOLAFIN,2,Leveraged,0.404
+CIPLA,4,High-Quality Growth,0.867
+COALINDIA,1,Balanced Performer,1.68
+DABUR,4,High-Quality Growth,0.662
+DIVISLAB,1,Balanced Performer,1.146
+DLF,1,Balanced Performer,1.182
+DMART,4,High-Quality Growth,2.175
+DRREDDY,4,High-Quality Growth,1.044
+EICHERMOT,1,Balanced Performer,0.819
+GAIL,0,Balanced Performer,0.758
+GODREJCP,0,Balanced Performer,0.771
+GRASIM,0,Balanced Performer,0.535
+HAL,3,Balanced Performer,1.312
+HAVELLS,4,High-Quality Growth,0.963
+HCLTECH,4,High-Quality Growth,0.213
+HDFCBANK,2,Leveraged,0.244
+HDFCLIFE,0,Balanced Performer,0.777
+HEROMOTOCO,4,High-Quality Growth,0.613
+HINDALCO,0,Balanced Performer,0.579
+HINDUNILVR,4,High-Quality Growth,0.742
+ICICIBANK,2,Leveraged,0.775
+ICICIGI,0,Balanced Performer,0.69
+ICICIPRULI,0,Balanced Performer,0.832
+INDIGO,3,Balanced Performer,0.714
+INDUSINDBK,2,Leveraged,0.292
+INFY,4,High-Quality Growth,0.569
+IOC,4,High-Quality Growth,1.069
+IRCTC,1,Balanced Performer,1.128
+IRFC,2,Leveraged,0.754
+ITC,1,Balanced Performer,0.808
+JINDALSTEL,0,Balanced Performer,0.578
+JIOFIN,1,Balanced Performer,1.296
+JSWENERGY,0,Balanced Performer,1.117
+JSWSTEEL,0,Balanced Performer,0.318
+KOTAKBANK,2,Leveraged,1.563
+LICI,4,High-Quality Growth,2.332
+LODHA,0,Balanced Performer,1.083
+LT,3,Balanced Performer,0.988
+LTIM,4,High-Quality Growth,0.273
+M&M,0,Balanced Performer,0.59
+MARUTI,4,High-Quality Growth,0.677
+MOTHERSON,0,Balanced Performer,0.959
+NAUKRI,1,Balanced Performer,1.26
+NESTLEIND,3,Balanced Performer,0.675
+NHPC,1,Balanced Performer,1.064
+NTPC,0,Balanced Performer,0.706
+ONGC,0,Balanced Performer,0.604
+PFC,2,Leveraged,1.166
+PIDILITIND,4,High-Quality Growth,0.343
+PNB,3,Balanced Performer,1.621
+POWERGRID,1,Balanced Performer,0.697
+RECLTD,2,Leveraged,0.89
+RELIANCE,0,Balanced Performer,0.295
+SBILIFE,0,Balanced Performer,0.799
+SHREECEM,0,Balanced Performer,0.448
+SHRIRAMFIN,2,Leveraged,1.078
+SIEMENS,4,High-Quality Growth,0.601
+SUNPHARMA,1,Balanced Performer,1.145
+TATACONSUM,0,Balanced Performer,0.387
+TATAMOTORS,4,High-Quality Growth,1.07
+TATAPOWER,0,Balanced Performer,0.427
+TATASTEEL,0,Balanced Performer,0.782
+TCS,3,Balanced Performer,1.085
+TECHM,0,Balanced Performer,1.012
+TITAN,4,High-Quality Growth,1.374
+TORNTPHARM,4,High-Quality Growth,0.692
+TRENT,4,High-Quality Growth,1.186
+TVSMOTOR,0,Balanced Performer,1.608
+ULTRACEMCO,0,Balanced Performer,0.446
+UNIONBANK,2,Leveraged,1.071
