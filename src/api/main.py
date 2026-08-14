@@ -1,7 +1,9 @@
-from fastapi import FastAPI, HTTPException, Query
 import sqlite3
 import pandas as pd
 from typing import Optional
+from fastapi import FastAPI, HTTPException, Query
+from functools import lru_cache
+import time
 
 DB_PATH = "data/nifty100.db"
 
@@ -10,6 +12,35 @@ app = FastAPI(
     version="1.0",
     description="REST API for Nifty 100 company financial data and analytics",
 )
+
+_latest_ratios_cache = {"data": None, "timestamp": 0}
+CACHE_TTL_SECONDS = 600  # 10 minutes
+
+
+def get_latest_ratios_cached():
+    """Cache the expensive 'latest year per company' query for 10 minutes,
+    since the underlying data only changes when the ETL pipeline re-runs,
+    not on every API request.
+    """
+    now = time.time()
+    if _latest_ratios_cache["data"] is None or (now - _latest_ratios_cache["timestamp"]) > CACHE_TTL_SECONDS:
+        conn = sqlite3.connect(DB_PATH)
+        df = pd.read_sql(
+            """SELECT r.*, c.company_name, s.broad_sector
+               FROM financial_ratios r
+               JOIN companies c ON r.company_id = c.id
+               LEFT JOIN sectors s ON r.company_id = s.company_id
+               WHERE (r.company_id, r.year) IN (
+                   SELECT company_id, MAX(year) FROM financial_ratios
+                   WHERE year GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]'
+                   GROUP BY company_id
+               )""",
+            conn,
+        )
+        conn.close()
+        _latest_ratios_cache["data"] = df
+        _latest_ratios_cache["timestamp"] = now
+    return _latest_ratios_cache["data"]
 
 
 def query_db(sql, params=()):
@@ -261,29 +292,22 @@ def portfolio_stats():
 @app.get("/api/v1/screener")
 def screener(min_roe: Optional[float] = None, max_de: Optional[float] = None,
              sector: Optional[str] = None):
-    """Screener: filter companies by ROE, D/E, and sector."""
-    sql = """
-        SELECT r.company_id, c.company_name, s.broad_sector,
-               r.return_on_equity_pct, r.debt_to_equity
-        FROM financial_ratios r
-        JOIN companies c ON r.company_id = c.id
-        LEFT JOIN sectors s ON r.company_id = s.company_id
-        WHERE (r.company_id, r.year) IN (
-            SELECT company_id, MAX(year) FROM financial_ratios
-            WHERE year GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]'
-            GROUP BY company_id
-        )
+    """Screener: filter companies by ROE, D/E, and sector. Uses a cached
+    snapshot of the latest ratios (refreshed every 10 min) instead of
+    re-running the expensive subquery on every request.
     """
-    params = []
-    if min_roe is not None:
-        sql += " AND r.return_on_equity_pct >= ?"; params.append(min_roe)
-    if max_de is not None:
-        sql += " AND r.debt_to_equity <= ?"; params.append(max_de)
-    if sector:
-        sql += " AND s.broad_sector = ?"; params.append(sector)
-    sql += " ORDER BY r.return_on_equity_pct DESC"
+    df = get_latest_ratios_cached()
 
-    results = query_db(sql, tuple(params))
+    if min_roe is not None:
+        df = df[df["return_on_equity_pct"] >= min_roe]
+    if max_de is not None:
+        df = df[df["debt_to_equity"] <= max_de]
+    if sector:
+        df = df[df["broad_sector"] == sector]
+
+    df = df.sort_values("return_on_equity_pct", ascending=False)
+    cols = ["company_id", "company_name", "broad_sector", "return_on_equity_pct", "debt_to_equity"]
+    results = df[cols].to_dict(orient="records")
     return {"count": len(results), "companies": results}
 
 
