@@ -5,9 +5,6 @@ import pandas as pd
 import sys
 import os
 
-# Build an absolute path to src/analytics regardless of where this script
-# is run from - relative paths like 'src/analytics' break if the working
-# directory isn't exactly the project root.
 THIS_DIR = os.path.dirname(os.path.abspath(__file__))
 ANALYTICS_DIR = os.path.join(THIS_DIR, "..", "..", "analytics")
 sys.path.append(os.path.abspath(ANALYTICS_DIR))

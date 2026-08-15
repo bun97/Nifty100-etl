@@ -3,7 +3,7 @@ import sqlite3
 import requests
 import concurrent.futures
 
-API_BASE = "http://localhost:8000"
+API_BASE = "http://127.0.0.1:8000"
 DB_PATH = "data/nifty100.db"
 
 
