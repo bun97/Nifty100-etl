@@ -254,21 +254,6 @@ TRENT,pro,free_cash_flow rule,Generates positive free cash flow
 TRENT,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
 TVSMOTOR,pro,return_on_equity_pct rule,"Strong Return on Equity (>20%), indicating efficient use of shareholder capital"
 TVSMOTOR,pro,return_on_equity_pct rule,Above-average Return on Equity (>15%)
-ULTRACEMCO,pro,debt_to_equity rule,"Low leverage (D/E under 0.3), conservative capital structure"
-ULTRACEMCO,pro,free_cash_flow rule,Generates positive free cash flow
-ULTRACEMCO,pro,interest_coverage rule,"Very comfortable interest coverage (>5x), low default risk"
-UNIONBANK,pro,free_cash_flow rule,Generates positive free cash flow
-UNIONBANK,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
-UNIONBANK,pro,net_profit_margin_pct rule,Consistently profitable with healthy margins
-UNITDSPR,pro,free_cash_flow rule,Generates positive free cash flow
-VBL,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
-VEDL,pro,free_cash_flow rule,Generates positive free cash flow
-VEDL,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
-WIPRO,pro,free_cash_flow rule,Generates positive free cash flow
-WIPRO,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
-ZOMATO,pro,free_cash_flow rule,Generates positive free cash flow
-ZOMATO,pro,cfo_pat_ratio rule,High quality earnings - cash flow exceeds reported profit
-ZYDUSLIFE,pro,free_cash_flow rule,Generates positive free cash flow
 ADANIENSOL,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
 ADANIENSOL,con,asset_turnover rule,"Low asset turnover, potentially inefficient asset use"
 ADANIENT,con,free_cash_flow rule,Negative free cash flow - burning cash
@@ -384,7 +369,3 @@ TITAN,con,debt_to_equity rule,"Moderately high leverage (D/E between 1-2), worth
 TVSMOTOR,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
 TVSMOTOR,con,free_cash_flow rule,Negative free cash flow - burning cash
 TVSMOTOR,con,cfo_pat_ratio rule,Accrual risk - cash flow well below reported profit
-UNIONBANK,con,debt_to_equity rule,"High leverage (D/E over 2), elevated financial risk"
-UNIONBANK,con,interest_coverage rule,"Weak interest coverage (<1.5x), limited buffer to service debt"
-UNIONBANK,con,return_on_capital_pct rule,Low Return on Capital Employed (<5%)
-VBL,con,free_cash_flow rule,Negative free cash flow - burning cash

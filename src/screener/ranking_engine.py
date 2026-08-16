@@ -1,20 +1,3 @@
-"""
-
-Combines multiple ratios into a single 0-100 composite score per company,
-using percentile-based normalization (so raw ratios of different scales/units
-become comparable) and the weighting scheme from the project spec:
-
-    Profitability (35%): ROE 15%, ROCE 10%, NPM 10%
-    Cash Quality (30%):  CFO/PAT 10%, FCF-positive flag 5%   [FCF CAGR to be
-                         added once merged with the CAGR module]
-    Leverage (15%):      D/E score 10%, ICR score 5%
-    Growth (20%):        placeholder until Revenue/PAT CAGR is merged in
-
-For now, weights are re-normalized across only the metrics we have available,
-so the score still sums to 100 without the missing growth component silently
-dragging every score down.
-"""
-
 import sqlite3
 import pandas as pd
 
